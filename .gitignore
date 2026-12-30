@@ -1,0 +1,12 @@
+# 虚拟环境
+venv/
+.env/
+
+# 缓存、输出图表、结果文件
+__pycache__/
+*.pyc
+*.png
+output*.csv
+
+# Mac 系统文件
+.DS_Store
